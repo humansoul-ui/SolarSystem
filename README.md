@@ -2,6 +2,8 @@
 
 A small Unity project that simulates a solar system with interactive elements, visual effects, and audio features. Built with Unity 2022.1.24f1.
 
+![image alt](<img width="527" height="915" alt="image" src="https://github.com/user-attachments/assets/73489214-7227-4728-afb7-7fdbbe4148be" />)
+
 ## 🎮 Play Online
 **Try the live demo here:** [Play My Solar System on itch.io](https://humanhafezi.itch.io/my-solar-system)
 
